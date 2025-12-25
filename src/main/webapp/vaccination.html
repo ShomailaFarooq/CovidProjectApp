@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<link rel="stylesheet" href="mycss.css"></link>
+<title>Covid Vaccination Preference Survey</title>
+<script src="./js/myscript.js"></script>
+</head>
+
+<body>
+	<h1 style="text-align:center;">Covid Vaccination Preference Survey</h1>
+	
+	<form method= "post" >
+		 <table align="center" >
+			  <tr><td>Name </td><td><input style="margin-left:18px" type="text" name="nm" id="nm" placeholder="enter name" autofocus  minlength="6"></td><td><p id="nmerr"></p></td></tr>
+			  <br/> 
+			  <tr><td>Gender </td><td><input style="margin-left:18px" type="text" name="gender" id="gender" placeholder="enter gender" ></td><td><p id="gerr"></p></td></tr>
+			  
+			  
+			  <tr><td>Age</td><td><input style="margin-left:18px" type="number" name="age" id="age" autofocus required min="18" max="60" ></td><td><p id="aerr"></p></td></tr>
+			  
+			  <tr><td>Preference</td><td><input type="radio" name="preference" id="covaxin" value="covaxin"><label for="covaxin">Covaxin</label>
+			                             <input type="radio" name="preference" id="covishield" value="covishield"><label for="covishield">Covishield</label>
+			                    </td><td><p id="perr"></p></td></tr>                 
+		  </table>
+		  <br/> 
+		  <button type="button" style="color: white; background-color:rgb(0, 0, 64);margin:auto;border:2px solid black;font-weight : bold;border-radius: 12px;
+				  font-size: 22px;display:block"onclick="getData()">Submit</button>
+	  
+	</form>
+	<br/>
+	<div id="mydata" align="center">
+	
+	</div>
+	<br/>
+	<br/>
+	<div id="mydiv" align="center">
+	
+	</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+"covishield":
+[
+{ 
+"name": "Covishield", 
+"seconddose": "56 days", 
+"sideeffects": ["fever","headache"], 
+"precautions": ["paracetamol for fever","consult doctor"]
+ }
+ ]
+ }

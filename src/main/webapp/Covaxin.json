@@ -1,0 +1,11 @@
+{
+"covaxin":
+[
+{ 
+"name": "Covaxin", 
+"seconddose": "28 days", 
+"sideeffects": ["fever","headache"],
+"precautions": ["paracetamol for fever","consult doctor"]
+ }
+ ]
+ }
